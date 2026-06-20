@@ -1,7 +1,7 @@
 ###############################################################################
 ##  scmfa_simulation.R
 ##  Replication script for the simulation studies in
-##  Arashi & Bekker (2026): "Sparse Contaminated Mixture of Factor Analyzers
+##  Arashi (2026): "Sparse Contaminated Mixture of Factor Analyzers
 ##  for High-Dimensional Clustering with Outliers".
 ##
 ##  This script implements SC-MFA and runs the simulation factorial reported
